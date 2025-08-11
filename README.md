@@ -1,5 +1,5 @@
-# Code_for_GeneEditing_Paper_Visscher_et_al_2024
-This folder contains R scripts (and data) to generate figures used in Visscher, Gyngell, Yengo, Savulescu (2024).
+# Code_for_GeneEditing_Paper_Visscher_et_al_2025
+This folder contains R scripts (and data) to generate figures used in Visscher, Gyngell, Yengo, Savulescu (2025).
 
 The list of files is below
 - Figure_1_Top_10_loci_edited.R
