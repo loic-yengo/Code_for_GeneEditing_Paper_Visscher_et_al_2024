@@ -72,7 +72,7 @@ bigPlot <- function(rg){
                          "Type 2 Diabetes (10%)","Coronary Artery Disease (6%)"),col=ColsD,pch=15:19,
            box.lty=0,cex=1.1,title="Disease (Prevalence)",title.adj = .1,title.col = 2)
   }
-  legend(0,50,legend="Higest Reduction",lty=2,box.lty=0)
+  legend(0,50,legend="Highest Reduction",lty=2,box.lty=0)
   
 }
 
