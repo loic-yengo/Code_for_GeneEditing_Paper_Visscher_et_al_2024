@@ -141,7 +141,7 @@ for(i in 1:ncol(diseaseTab)){
 legend(0,ymax,legend=c("Alzheimer's (5%)","MDD (15%)","Schizophrenia (1%)",
                      "Type 2 Diabetes (10%)","Coronary Artery Disease (6%)"),col=ColsD,pch=15:19,
        box.lty=0,cex=1.1,title="Disease (Prevalence)",title.adj = .1,title.col = 2)
-#legend(7,ymax,legend="Higest Reduction",lty=2,box.lty=0)
+#legend(7,ymax,legend="Highest Reduction",lty=2,box.lty=0)
 
 ## PLOT QUANTITATIVE TRAITS
 qtTab <- matrix(NA,nrow=nLociMax,ncol=length(qtTraits))
